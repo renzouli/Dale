@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+:root {
+  font-family: 'Poppins', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-serif {
+  font-family: 'Cormorant Garamond', 'Playfair Display', serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #fdf8f6;
+  color: #4a3a3a;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
+}
+.animate-float { animation: float 6s ease-in-out infinite; }
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-fadeup { animation: fadeUp 0.8s ease-out both; }
+
+/* Soft scrollbar */
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: #fdf2f0; }
+::-webkit-scrollbar-thumb { background: #f3c6c6; border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: #e8a8a8; }
